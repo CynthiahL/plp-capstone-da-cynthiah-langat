@@ -1,9 +1,9 @@
 # plp-capstone-da-cynthiah-langat
 # India COVID-19 Surveillance, Testing & Vaccination Analysis
 
-**Author:** [Your Name]  
+**Author:** Cynthiah Lang'at 
 **Track:** Data Analytics Capstone — Public Health & Epidemiology  
-**Date:** December 2026  
+**Date:** 7th December 2026  
 
 ---
 
