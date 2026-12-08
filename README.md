@@ -76,6 +76,6 @@ Public-health leaders at India's National COVID-19 Response Taskforce must alloc
 ---
 
 ## 6. Interactive Dashboard
-* **Live Looker Studio Dashboard:** [India COVID-19 Surveillance & Vaccination Dashboard]([https://google.com/datastudio.google.com/reporting/56fa8333-7a64-4a63-bb90-c0005b44028f))
+* **Live Looker Studio Dashboard:** [India COVID-19 Surveillance & Vaccination Dashboard](https://datastudio.google.com/reporting/56fa8333-7a64-4a63-bb90-c0005b44028f)
 
 ![India COVID-19 Looker Studio Dashboard](reports/dashboard.png)
